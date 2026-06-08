@@ -49,3 +49,32 @@ De esta manera la máquina suma todos los resultados y compara el puntaje con un
 
 ---
 
+# Máquina de Clasificación de Patrones Binarios
+
+Aplicación desarrollada en Streamlit que implementa una máquina simple de clasificación capaz de determinar si una imagen binaria corresponde o no a una letra T.
+
+## Objetivo
+
+Construir un clasificador manual utilizando Python básico, pesos ajustables y un umbral de decisión, sin utilizar librerías de Machine Learning o Deep Learning.
+
+## Características
+
+- Cálculo de puntajes mediante matrices binarias.
+- Pesos ajustables en tiempo real.
+- Umbral (threshold) configurable.
+- Clasificación automática:
+  - Es una T
+  - No es una T
+- Evaluación de ejemplos positivos y negativos.
+- Detección de errores de clasificación.
+- Cálculo de precisión del clasificador.
+- Reflexión conceptual integrada en la aplicación.
+
+## Tecnologías utilizadas
+
+- Python
+- Streamlit
+
+## Autor
+
+Marcelo Suárez Higuita
